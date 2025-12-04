@@ -1,0 +1,4 @@
+ "-- selecionar todos os filmes"
+SELECT * FROM movies;
+"-- selecionar os direstores"
+select director from movies
